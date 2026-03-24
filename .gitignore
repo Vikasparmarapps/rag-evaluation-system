@@ -1,0 +1,45 @@
+# 🔹 Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pyc.*
+
+# 🔹 Virtual Environment
+.venv/
+venv/
+env/
+
+# 🔹 Environment Variables
+.env
+
+# 🔹 Streamlit
+.streamlit/
+
+# 🔹 Data Files (temporary uploads)
+data/
+*.pdf
+*.txt
+
+# 🔹 Vector Database
+chroma_db/
+
+# 🔹 OS Files
+.DS_Store
+Thumbs.db
+
+# 🔹 Logs
+*.log
+
+# 🔹 Jupyter (if used)
+.ipynb_checkpoints/
+
+# 🔹 Build / dist
+build/
+dist/
+*.egg-info/
+
+# 🔹 IDE files
+.vscode/
+.idea/
+
